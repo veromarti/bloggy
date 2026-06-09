@@ -34,7 +34,7 @@
                     </div>
                 @endif
 
-                <form class="mt-8 space-y-5" method="POST" action="{{ route('users.store') }}">
+                <form class="mt-8 space-y-5" method="POST" action="/users">
                     @csrf
 
                     <div>
